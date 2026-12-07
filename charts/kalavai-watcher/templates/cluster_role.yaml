@@ -25,8 +25,11 @@ rules:
         - kalavai.net
         - traefik.io
         - gateway.networking.k8s.io
+        - cert-manager.io
     resources:
       - pods
+      - certificates
+      - clusterissuers
       - clusterrolebindings
       - clusterroles
       - componentstatuses
@@ -71,4 +74,5 @@ rules:
       - jobs/status
       - datasets
       - middlewares
+      - tlsstores
     verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
