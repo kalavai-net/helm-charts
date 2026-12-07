@@ -788,6 +788,16 @@ entries:
   kalavai-watcher:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-07T11:07:51.333266746Z"
+    description: A Helm chart for kubernetes api in Kalavai
+    digest: 0af873361f79c0212077366ece7fb507568964ce8d6d44e57d9d62c14d0c8820
+    name: kalavai-watcher
+    type: application
+    urls:
+    - https://github.com/kalavai-net/helm-charts/releases/download/kalavai-watcher-0.5.0/kalavai-watcher-0.5.0.tgz
+    version: 0.5.0
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-06-17T09:26:55.385369225Z"
     description: A Helm chart for kubernetes api in Kalavai
     digest: 4f55c4ef1e04a87ada280df1249fd13dfe1ed922a0098d1d4c994a18a7b10e9a
@@ -1961,4 +1971,4 @@ entries:
     urls:
     - https://github.com/kalavai-net/helm-charts/releases/download/lws-0.1.0/lws-0.1.0.tgz
     version: 0.1.0
-generated: "2026-06-17T09:26:55.385825757Z"
+generated: "2026-12-07T11:07:51.33363375Z"
